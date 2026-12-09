@@ -1,0 +1,5 @@
+stream	md5 (avmdec == dav2d base == cand2; film grain applied)
+sintel-8bit.obu	b33824415f54fa9247092ea32e673ec4
+sintel-10bit.obu	77a5ffb8836e09c195c09f8409244475
+ed-intra.obu	60d788fb1f5b9f4ceaecd586ad6db170
+ed-fg.obu	4800413ea0fbaa4a7bac1b02237bd53e

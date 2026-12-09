@@ -1,0 +1,14 @@
+$schema: https://raw.githubusercontent.com/CodSpeedHQ/codspeed/refs/heads/main/schemas/codspeed.schema.json
+
+# Run from the root of a dav2d checkout, with this repository cloned into bench-data/
+# and dav2d built in build/ (see README.md).
+
+options:
+  warmup-time: 1s
+  max-time: 10s
+
+benchmarks:
+  - name: elephants-dream-1080p-filmgrain-1t
+    exec: build/tools/dav2d -q --threads 1 --filmgrain 1 -i bench-data/ed-fg.obu -o /dev/null --muxer null
+  - name: sintel-1080p-8bit-1t
+    exec: build/tools/dav2d -q --threads 1 -i bench-data/sintel-8bit.obu -o /dev/null --muxer null
